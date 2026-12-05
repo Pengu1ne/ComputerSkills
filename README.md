@@ -7,6 +7,12 @@ Each folder contains
 - References (if not included inside the scripts)
 - Notes
 
+NOTE: Some of the exercises were part of the courses, which have their own repositories.
+For these execrises, the codes and scripts can be found:
+
+- [Practical machine learning for spatial data](https://github.com/Pengu1ne/Mina_GeoML) by CSC
+- [HPC-python](https://github.com/Pengu1ne/hpc-python) by CSC
+
 ## Folder: Python-ex
 
 The folder contains my Python scripts and currently has:
