@@ -22,3 +22,12 @@ The folder contains my Python scripts and currently has:
     - Short codes
     - Diagrams : Visualizing data with Python (matplotlib)
 
+## To be added / In progress:
+
+In local copy, I am working on:
+
+- SQL (PostgreSQL)
+- Power BI (visuals)
+- ML: Python (scikit-learn, TF)
+
+They will be updated regurlarly and might contain limited data, typos, and errors.
