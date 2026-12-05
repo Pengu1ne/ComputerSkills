@@ -7,5 +7,5 @@ Majority of the codes are collected from the internet and will have the appropia
 NOTE: Some of the exercises were part of the courses, which have their own repositories.
 For these execrises, the codes and scripts can be found:
 
-- [Practical machine learning for spatial data](https://github.com/Pengu1ne/Mina_GeoML) by CSC\
+- [Practical machine learning for spatial data](https://github.com/Pengu1ne/Mina_GeoML) by CSC
 - [HPC-python](https://github.com/Pengu1ne/hpc-python) by CSC
