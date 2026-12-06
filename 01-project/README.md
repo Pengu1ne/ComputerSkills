@@ -1,0 +1,16 @@
+# Finding trends and anomalies form the data
+
+The idea of this exercise is to:
+
+1. Convert .csv into SQL dataset
+2. Find trends and anomalies
+3. BONUS: visualize data
+
+The data is taken from [UK Police open data](https://data.police.uk/data/).
+The exercise is started by taking only 2026-09 and Avon and Somerset Constabulary.
+
+## Progress
+
+1. Downloaded - DONE
+2. Translated into SQL - WIP
+    - NULL handling - WIP
