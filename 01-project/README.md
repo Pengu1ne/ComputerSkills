@@ -14,3 +14,4 @@ The exercise is started by taking only 2026-09 and Avon and Somerset Constabular
 1. Downloaded - DONE
 2. Translated into SQL - WIP
     - NULL handling - WIP
+        - Dates: dates were in 'YYYY-MM' format and changed into 'YYYY-MM-DD', where 'DD' = 01
