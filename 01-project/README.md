@@ -16,3 +16,4 @@ The exercise is started by taking only 2026-09 and Avon and Somerset Constabular
     - NULL handling - WIP
         - Dates: dates were in 'YYYY-MM' format and changed into 'YYYY-MM-DD', where 'DD' = 01
         - Counted NULLs by SQL QUERY (AI assisted) - DONE
+        - Counted NULLs by Python/pandas - DONE
