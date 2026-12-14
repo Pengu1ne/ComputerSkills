@@ -21,3 +21,6 @@ The exercise is started by taking only 2026-09 and Avon and Somerset Constabular
         - Replace last_outcome as "Unknown". Reason: not known - :yellow_circle:
         - Replace context as "Unknown". Reason: not known - :yellow_circle:
         - Rest: leave NULLs. Reason: official data and should be updated as such. - :yellow_circle: / :green_circle:
+3. Add a new table and modify it the same way :red_circle:
+    - Visualise trends (Power BI)  :red:circles:
+    - Create a ML script to predict trends (Python) :red_circle:
