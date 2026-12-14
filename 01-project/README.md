@@ -17,3 +17,7 @@ The exercise is started by taking only 2026-09 and Avon and Somerset Constabular
         - Dates: dates were in 'YYYY-MM' format and changed into 'YYYY-MM-DD', where 'DD' = 01
         - Counted NULLs by SQL QUERY (AI assisted) - DONE
         - Counted NULLs by Python/pandas - DONE
+        - Replace longitude/latitude by averages. Resason: data from one street - WIP
+        - Replace last_outcome as "Unknown". Reason: not known - WIP
+        - Replace context as "Unknown". Reason: not known - WIP
+        - Rest: leave NULLs. Reason: official data and should be updated as such. - WIP/DONE
