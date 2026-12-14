@@ -11,13 +11,13 @@ The exercise is started by taking only 2026-09 and Avon and Somerset Constabular
 
 ## Progress
 
-1. Downloaded - DONE
-2. Translated into SQL - WIP
-    - NULL handling - WIP
-        - Dates: dates were in 'YYYY-MM' format and changed into 'YYYY-MM-DD', where 'DD' = 01
-        - Counted NULLs by SQL QUERY (AI assisted) - DONE
-        - Counted NULLs by Python/pandas - DONE
-        - Replace longitude/latitude by averages. Resason: data from one street - WIP
-        - Replace last_outcome as "Unknown". Reason: not known - WIP
-        - Replace context as "Unknown". Reason: not known - WIP
-        - Rest: leave NULLs. Reason: official data and should be updated as such. - WIP/DONE
+1. Downloaded - :green_circle:
+2. Translated into SQL - :green_circle:
+    - NULL handling - :yellow_circle:
+        - Dates: dates were in 'YYYY-MM' format and changed into 'YYYY-MM-DD', where 'DD' = 01 :green_circle:
+        - Counted NULLs by SQL QUERY (AI assisted) - :green_circle:
+        - Counted NULLs by Python/pandas - :green_circle:
+        - Replace longitude/latitude by averages. Resason: data from one street - :yellow_circle:
+        - Replace last_outcome as "Unknown". Reason: not known - :yellow_circle:
+        - Replace context as "Unknown". Reason: not known - :yellow_circle:
+        - Rest: leave NULLs. Reason: official data and should be updated as such. - :yellow_circle: / :green_circle:
